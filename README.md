@@ -4,7 +4,7 @@
   <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="assets/header-mobile-dark.svg">
   <source media="(max-width: 767px)" srcset="assets/header-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" alt="Cybersecurity and automation. Linux, networks and AI. Always learning." width="100%">
+  <img src="assets/header-light.svg" alt="Cybersecurity and automation. Linux, networks and AI." width="100%">
 </picture>
 
 <details>
@@ -12,7 +12,7 @@
 
 <h2>Hola, soy Jhon Carlos</h2>
 
-<p>Trabajo en ciberseguridad, desde Bolivia.<br>Estudié Ingeniería en Tecnologías de Información y Seguridad en la USFX, en Chuquisaca.<br>Me gusta encontrar lo que importa entre el ruido y automatizar lo que se repite.<br>Ahora estoy aprendiendo red team.</p>
+<p>Trabajo en ciberseguridad, desde Bolivia.<br>Estudié Ingeniería en Tecnologías de Información y Seguridad en la USFX, en Chuquisaca.<br>Me gusta encontrar lo que importa entre el ruido y automatizar lo que se repite.<br></p>
 
 <p>
 <picture>
@@ -45,7 +45,7 @@
 
 <h2>Hi, I'm Jhon Carlos</h2>
 
-<p>I work in cybersecurity, from Bolivia.<br>I studied Information Technology and Security Engineering at San Francisco Xavier University (USFX).<br>I like finding what matters among the noise and automating whatever repeats.<br>Right now I'm learning red team.</p>
+<p>I work in cybersecurity, from Bolivia.<br>I studied Information Technology and Security Engineering at San Francisco Xavier University (USFX).<br>I like finding what matters among the noise and automating whatever repeats.<br></p>
 
 <p>
 <picture>
